@@ -1,0 +1,74 @@
+2025-12-01 23:51:13,783[INFO][FluLogger.py:102][19112] ===================================================
+2025-12-01 23:51:13,786[INFO][FluLogger.py:103][19112] [AppName] example
+2025-12-01 23:51:13,786[INFO][FluLogger.py:104][19112] [AppPath] example\main.py
+2025-12-01 23:51:13,786[INFO][FluLogger.py:105][19112] [ProcessId] 1080
+2025-12-01 23:51:13,786[INFO][FluLogger.py:106][19112] [DeviceInfo]
+2025-12-01 23:51:13,786[INFO][FluLogger.py:107][19112]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-01 23:51:13,787[INFO][FluLogger.py:108][19112]   [Manufacturer] 11
+2025-12-01 23:51:13,787[INFO][FluLogger.py:109][19112]   [CPU_ABI] x86_64
+2025-12-01 23:51:13,787[INFO][FluLogger.py:110][19112] [LOG_LEVEL] DEBUG
+2025-12-01 23:51:13,788[INFO][FluLogger.py:111][19112] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251201.log
+2025-12-01 23:51:13,788[INFO][FluLogger.py:112][19112] ===================================================
+2025-12-01 23:51:13,788[DEBUG][main.py:41][19112] Load the resource 'example.imports.resource_rc'
+2025/12/01 23:51:13.824[DEBUG][19112]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/01 23:51:15.664[DEBUG][MainWindow.qml:351][19112]:start check update...
+2025/12/01 23:51:17.075[WARNING][19112]:Retrying to obtain clipboard.
+2025/12/01 23:51:17.938[DEBUG][MainWindow.qml:360][19112]:current version 1.7.6
+2025/12/01 23:51:17.939[DEBUG][MainWindow.qml:361][19112]:new version 1.7.7
+2025/12/01 23:51:17.940[DEBUG][MainWindow.qml:354][19112]:check update finish
+2025/12/01 23:51:28.099[WARNING][19112]:Retrying to obtain clipboard.
+2025/12/01 23:51:29.100[WARNING][19112]:Retrying to obtain clipboard.
+2025/12/01 23:51:38.179[WARNING][19112]:Retrying to obtain clipboard.
+2025/12/01 23:51:38.234[WARNING][19112]:Retrying to obtain clipboard.
+2025/12/01 23:51:57.279[WARNING][19112]:Retrying to obtain clipboard.
+2025/12/01 23:52:02.302[WARNING][19112]:Retrying to obtain clipboard.
+2025/12/01 23:52:03.319[WARNING][19112]:Retrying to obtain clipboard.
+2025/12/01 23:52:04.346[WARNING][19112]:Retrying to obtain clipboard.
+2025/12/01 23:52:41.663[DEBUG][MainWindow.qml:351][19112]:start check update...
+2025/12/01 23:52:42.811[DEBUG][MainWindow.qml:360][19112]:current version 1.7.6
+2025/12/01 23:52:42.811[DEBUG][MainWindow.qml:361][19112]:new version 1.7.7
+2025/12/01 23:52:42.812[DEBUG][MainWindow.qml:354][19112]:check update finish
+2025-12-01 23:55:08,683[INFO][FluLogger.py:102][4552] ===================================================
+2025-12-01 23:55:08,683[INFO][FluLogger.py:103][4552] [AppName] example
+2025-12-01 23:55:08,684[INFO][FluLogger.py:104][4552] [AppPath] example\main.py
+2025-12-01 23:55:08,684[INFO][FluLogger.py:105][4552] [ProcessId] 8424
+2025-12-01 23:55:08,684[INFO][FluLogger.py:106][4552] [DeviceInfo]
+2025-12-01 23:55:08,685[INFO][FluLogger.py:107][4552]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-01 23:55:08,685[INFO][FluLogger.py:108][4552]   [Manufacturer] 11
+2025-12-01 23:55:08,685[INFO][FluLogger.py:109][4552]   [CPU_ABI] x86_64
+2025-12-01 23:55:08,685[INFO][FluLogger.py:110][4552] [LOG_LEVEL] DEBUG
+2025-12-01 23:55:08,685[INFO][FluLogger.py:111][4552] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251201.log
+2025-12-01 23:55:08,685[INFO][FluLogger.py:112][4552] ===================================================
+2025-12-01 23:55:08,685[DEBUG][main.py:41][4552] Load the resource 'example.imports.resource_rc'
+2025/12/01 23:55:08.726[DEBUG][4552]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/01 23:55:10.591[DEBUG][MainWindow.qml:351][4552]:start check update...
+2025/12/01 23:55:12.769[DEBUG][MainWindow.qml:360][4552]:current version 1.7.6
+2025/12/01 23:55:12.769[DEBUG][MainWindow.qml:361][4552]:new version 1.7.7
+2025/12/01 23:55:12.772[DEBUG][MainWindow.qml:354][4552]:check update finish
+2025/12/01 23:55:13.796[WARNING][4552]:Retrying to obtain clipboard.
+2025/12/01 23:55:14.785[WARNING][4552]:Retrying to obtain clipboard.
+2025/12/01 23:55:15.776[WARNING][4552]:Retrying to obtain clipboard.
+2025/12/01 23:55:17.822[WARNING][4552]:Retrying to obtain clipboard.
+2025/12/01 23:55:20.793[WARNING][4552]:Retrying to obtain clipboard.
+2025/12/01 23:55:25.863[WARNING][4552]:Retrying to obtain clipboard.
+2025/12/01 23:55:29.859[WARNING][4552]:Retrying to obtain clipboard.
+2025/12/01 23:55:32.912[WARNING][4552]:Retrying to obtain clipboard.
+2025/12/01 23:55:33.902[WARNING][4552]:Retrying to obtain clipboard.
+2025-12-01 23:56:11,814[INFO][FluLogger.py:102][14536] ===================================================
+2025-12-01 23:56:11,815[INFO][FluLogger.py:103][14536] [AppName] example
+2025-12-01 23:56:11,815[INFO][FluLogger.py:104][14536] [AppPath] example\main.py
+2025-12-01 23:56:11,816[INFO][FluLogger.py:105][14536] [ProcessId] 17212
+2025-12-01 23:56:11,816[INFO][FluLogger.py:106][14536] [DeviceInfo]
+2025-12-01 23:56:11,816[INFO][FluLogger.py:107][14536]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-01 23:56:11,816[INFO][FluLogger.py:108][14536]   [Manufacturer] 11
+2025-12-01 23:56:11,816[INFO][FluLogger.py:109][14536]   [CPU_ABI] x86_64
+2025-12-01 23:56:11,817[INFO][FluLogger.py:110][14536] [LOG_LEVEL] DEBUG
+2025-12-01 23:56:11,817[INFO][FluLogger.py:111][14536] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251201.log
+2025-12-01 23:56:11,817[INFO][FluLogger.py:112][14536] ===================================================
+2025-12-01 23:56:11,817[DEBUG][main.py:41][14536] Load the resource 'example.imports.resource_rc'
+2025/12/01 23:56:11.851[DEBUG][14536]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/01 23:56:13.685[DEBUG][MainWindow.qml:351][14536]:start check update...
+2025/12/01 23:56:15.672[DEBUG][MainWindow.qml:360][14536]:current version 1.7.6
+2025/12/01 23:56:15.673[DEBUG][MainWindow.qml:361][14536]:new version 1.7.7
+2025/12/01 23:56:15.674[DEBUG][MainWindow.qml:354][14536]:check update finish
+2025/12/01 23:57:31.240[WARNING][FluentInitializrWindow.qml:105][14536]:qrc:/example/qml/window/FluentInitializrWindow.qml:105: Error: [Errno 2] No such file or directory: 'D:\\PyCode\\PySide6-FluentUI-QML\\source.zip'

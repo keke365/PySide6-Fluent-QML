@@ -1,0 +1,578 @@
+2025-12-02 00:02:40,888[INFO][FluLogger.py:102][11580] ===================================================
+2025-12-02 00:02:40,888[INFO][FluLogger.py:103][11580] [AppName] example
+2025-12-02 00:02:40,888[INFO][FluLogger.py:104][11580] [AppPath] example\main.py
+2025-12-02 00:02:40,888[INFO][FluLogger.py:105][11580] [ProcessId] 18596
+2025-12-02 00:02:40,888[INFO][FluLogger.py:106][11580] [DeviceInfo]
+2025-12-02 00:02:40,888[INFO][FluLogger.py:107][11580]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 00:02:40,888[INFO][FluLogger.py:108][11580]   [Manufacturer] 11
+2025-12-02 00:02:40,888[INFO][FluLogger.py:109][11580]   [CPU_ABI] x86_64
+2025-12-02 00:02:40,888[INFO][FluLogger.py:110][11580] [LOG_LEVEL] DEBUG
+2025-12-02 00:02:40,895[INFO][FluLogger.py:111][11580] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 00:02:40,895[INFO][FluLogger.py:112][11580] ===================================================
+2025-12-02 00:02:40,895[DEBUG][main.py:41][11580] Load the resource 'example.imports.resource_rc'
+2025/12/02 00:02:40.940[DEBUG][11580]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 00:02:43.010[DEBUG][MainWindow.qml:351][11580]:start check update...
+2025/12/02 00:02:45.319[DEBUG][MainWindow.qml:360][11580]:current version 1.7.6
+2025/12/02 00:02:45.319[DEBUG][MainWindow.qml:361][11580]:new version 1.7.7
+2025/12/02 00:02:45.323[DEBUG][MainWindow.qml:354][11580]:check update finish
+2025-12-02 00:09:41,855[INFO][FluLogger.py:102][18176] ===================================================
+2025-12-02 00:09:41,856[INFO][FluLogger.py:103][18176] [AppName] example
+2025-12-02 00:09:41,856[INFO][FluLogger.py:104][18176] [AppPath] example/main.py
+2025-12-02 00:09:41,857[INFO][FluLogger.py:105][18176] [ProcessId] 9288
+2025-12-02 00:09:41,857[INFO][FluLogger.py:106][18176] [DeviceInfo]
+2025-12-02 00:09:41,857[INFO][FluLogger.py:107][18176]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 00:09:41,857[INFO][FluLogger.py:108][18176]   [Manufacturer] 11
+2025-12-02 00:09:41,857[INFO][FluLogger.py:109][18176]   [CPU_ABI] x86_64
+2025-12-02 00:09:41,857[INFO][FluLogger.py:110][18176] [LOG_LEVEL] DEBUG
+2025-12-02 00:09:41,858[INFO][FluLogger.py:111][18176] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 00:09:41,858[INFO][FluLogger.py:112][18176] ===================================================
+2025-12-02 00:09:41,858[DEBUG][main.py:41][18176] Load the resource 'example.imports.resource_rc'
+2025/12/02 00:09:41.903[DEBUG][18176]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 00:09:44.720[DEBUG][MainWindow.qml:351][18176]:start check update...
+2025/12/02 00:09:46.686[DEBUG][MainWindow.qml:360][18176]:current version 1.7.6
+2025/12/02 00:09:46.686[DEBUG][MainWindow.qml:361][18176]:new version 1.7.7
+2025/12/02 00:09:46.692[DEBUG][MainWindow.qml:354][18176]:check update finish
+2025/12/02 00:09:48.421[WARNING][18176]:Retrying to obtain clipboard.
+2025/12/02 00:10:15.578[WARNING][18176]:Retrying to obtain clipboard.
+2025/12/02 00:10:17.589[WARNING][18176]:Retrying to obtain clipboard.
+2025/12/02 00:10:17.645[WARNING][18176]:Retrying to obtain clipboard.
+2025/12/02 00:10:24.629[WARNING][18176]:Retrying to obtain clipboard.
+2025/12/02 00:10:30.686[WARNING][18176]:Retrying to obtain clipboard.
+2025/12/02 00:10:34.762[WARNING][18176]:Retrying to obtain clipboard.
+2025/12/02 00:10:37.748[WARNING][18176]:Retrying to obtain clipboard.
+2025-12-02 00:33:53,692[INFO][FluLogger.py:102][14184] ===================================================
+2025-12-02 00:33:53,692[INFO][FluLogger.py:103][14184] [AppName] example
+2025-12-02 00:33:53,692[INFO][FluLogger.py:104][14184] [AppPath] example\main.py
+2025-12-02 00:33:53,692[INFO][FluLogger.py:105][14184] [ProcessId] 14600
+2025-12-02 00:33:53,692[INFO][FluLogger.py:106][14184] [DeviceInfo]
+2025-12-02 00:33:53,692[INFO][FluLogger.py:107][14184]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 00:33:53,692[INFO][FluLogger.py:108][14184]   [Manufacturer] 11
+2025-12-02 00:33:53,692[INFO][FluLogger.py:109][14184]   [CPU_ABI] x86_64
+2025-12-02 00:33:53,698[INFO][FluLogger.py:110][14184] [LOG_LEVEL] DEBUG
+2025-12-02 00:33:53,698[INFO][FluLogger.py:111][14184] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 00:33:53,698[INFO][FluLogger.py:112][14184] ===================================================
+2025-12-02 00:33:53,698[DEBUG][main.py:41][14184] Load the resource 'example.imports.resource_rc'
+2025/12/02 00:33:53.799[DEBUG][14184]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 00:33:58.379[DEBUG][MainWindow.qml:351][14184]:start check update...
+2025/12/02 00:34:00.796[DEBUG][MainWindow.qml:360][14184]:current version 1.7.6
+2025/12/02 00:34:00.796[DEBUG][MainWindow.qml:361][14184]:new version 1.7.7
+2025/12/02 00:34:00.802[DEBUG][MainWindow.qml:354][14184]:check update finish
+2025-12-02 10:21:06,438[INFO][FluLogger.py:102][4040] ===================================================
+2025-12-02 10:21:06,439[INFO][FluLogger.py:103][4040] [AppName] example
+2025-12-02 10:21:06,439[INFO][FluLogger.py:104][4040] [AppPath] example/main.py
+2025-12-02 10:21:06,439[INFO][FluLogger.py:105][4040] [ProcessId] 12028
+2025-12-02 10:21:06,439[INFO][FluLogger.py:106][4040] [DeviceInfo]
+2025-12-02 10:21:06,440[INFO][FluLogger.py:107][4040]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 10:21:06,440[INFO][FluLogger.py:108][4040]   [Manufacturer] 11
+2025-12-02 10:21:06,440[INFO][FluLogger.py:109][4040]   [CPU_ABI] x86_64
+2025-12-02 10:21:06,440[INFO][FluLogger.py:110][4040] [LOG_LEVEL] DEBUG
+2025-12-02 10:21:06,440[INFO][FluLogger.py:111][4040] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 10:21:06,440[INFO][FluLogger.py:112][4040] ===================================================
+2025-12-02 10:21:06,440[DEBUG][main.py:41][4040] Load the resource 'example.imports.resource_rc'
+2025/12/02 10:21:06.472[DEBUG][4040]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 10:21:08.509[DEBUG][MainWindow.qml:351][4040]:start check update...
+2025/12/02 10:21:09.811[DEBUG][MainWindow.qml:360][4040]:current version 1.7.6
+2025/12/02 10:21:09.811[DEBUG][MainWindow.qml:361][4040]:new version 1.7.7
+2025/12/02 10:21:09.813[DEBUG][MainWindow.qml:354][4040]:check update finish
+2025/12/02 10:21:55.808[WARNING][Qt_174_RemoteLoader.qml:-1][4040]:https://zhu-zichu.gitee.io/Qt_174_RemoteLoader.qml: File not found
+2025/12/02 10:22:01.875[WARNING][13892]:QPainter::end: Painter ended with 1 saved states
+2025-12-02 11:03:02,158[INFO][FluLogger.py:102][10428] ===================================================
+2025-12-02 11:03:02,158[INFO][FluLogger.py:103][10428] [AppName] example
+2025-12-02 11:03:02,158[INFO][FluLogger.py:104][10428] [AppPath] example/main.py
+2025-12-02 11:03:02,158[INFO][FluLogger.py:105][10428] [ProcessId] 2136
+2025-12-02 11:03:02,160[INFO][FluLogger.py:106][10428] [DeviceInfo]
+2025-12-02 11:03:02,160[INFO][FluLogger.py:107][10428]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 11:03:02,161[INFO][FluLogger.py:108][10428]   [Manufacturer] 11
+2025-12-02 11:03:02,161[INFO][FluLogger.py:109][10428]   [CPU_ABI] x86_64
+2025-12-02 11:03:02,161[INFO][FluLogger.py:110][10428] [LOG_LEVEL] DEBUG
+2025-12-02 11:03:02,162[INFO][FluLogger.py:111][10428] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 11:03:02,162[INFO][FluLogger.py:112][10428] ===================================================
+2025-12-02 11:03:02,162[DEBUG][main.py:41][10428] Load the resource 'example.imports.resource_rc'
+2025/12/02 11:03:02.201[DEBUG][10428]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 11:03:03.854[DEBUG][MainWindow.qml:351][10428]:start check update...
+2025/12/02 11:03:05.192[DEBUG][MainWindow.qml:360][10428]:current version 1.7.6
+2025/12/02 11:03:05.192[DEBUG][MainWindow.qml:361][10428]:new version 1.7.7
+2025/12/02 11:03:05.198[DEBUG][MainWindow.qml:354][10428]:check update finish
+2025-12-02 11:49:07,889[INFO][FluLogger.py:102][11548] ===================================================
+2025-12-02 11:49:07,889[INFO][FluLogger.py:103][11548] [AppName] example
+2025-12-02 11:49:07,889[INFO][FluLogger.py:104][11548] [AppPath] .\example\main.py
+2025-12-02 11:49:07,889[INFO][FluLogger.py:105][11548] [ProcessId] 2688
+2025-12-02 11:49:07,889[INFO][FluLogger.py:106][11548] [DeviceInfo]
+2025-12-02 11:49:07,889[INFO][FluLogger.py:107][11548]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 11:49:07,889[INFO][FluLogger.py:108][11548]   [Manufacturer] 11
+2025-12-02 11:49:07,889[INFO][FluLogger.py:109][11548]   [CPU_ABI] x86_64
+2025-12-02 11:49:07,889[INFO][FluLogger.py:110][11548] [LOG_LEVEL] DEBUG
+2025-12-02 11:49:07,889[INFO][FluLogger.py:111][11548] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 11:49:07,889[INFO][FluLogger.py:112][11548] ===================================================
+2025-12-02 11:49:07,889[DEBUG][main.py:41][11548] Load the resource 'example.imports.resource_rc'
+2025/12/02 11:49:07.937[DEBUG][11548]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 11:49:09.852[DEBUG][MainWindow.qml:351][11548]:start check update...
+2025/12/02 11:49:11.057[DEBUG][MainWindow.qml:360][11548]:current version 1.7.6
+2025/12/02 11:49:11.066[DEBUG][MainWindow.qml:361][11548]:new version 1.7.7
+2025/12/02 11:49:11.067[DEBUG][MainWindow.qml:354][11548]:check update finish
+2025-12-02 11:51:49,932[INFO][FluLogger.py:102][14212] ===================================================
+2025-12-02 11:51:49,932[INFO][FluLogger.py:103][14212] [AppName] example
+2025-12-02 11:51:49,933[INFO][FluLogger.py:104][14212] [AppPath] example/main.py
+2025-12-02 11:51:49,933[INFO][FluLogger.py:105][14212] [ProcessId] 17852
+2025-12-02 11:51:49,933[INFO][FluLogger.py:106][14212] [DeviceInfo]
+2025-12-02 11:51:49,933[INFO][FluLogger.py:107][14212]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 11:51:49,934[INFO][FluLogger.py:108][14212]   [Manufacturer] 11
+2025-12-02 11:51:49,934[INFO][FluLogger.py:109][14212]   [CPU_ABI] x86_64
+2025-12-02 11:51:49,934[INFO][FluLogger.py:110][14212] [LOG_LEVEL] DEBUG
+2025-12-02 11:51:49,935[INFO][FluLogger.py:111][14212] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 11:51:49,935[INFO][FluLogger.py:112][14212] ===================================================
+2025-12-02 11:51:49,935[DEBUG][main.py:41][14212] Load the resource 'example.imports.resource_rc'
+2025/12/02 11:51:49.980[DEBUG][14212]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 11:51:52.076[DEBUG][MainWindow.qml:351][14212]:start check update...
+2025/12/02 11:51:53.372[DEBUG][MainWindow.qml:360][14212]:current version 1.7.6
+2025/12/02 11:51:53.373[DEBUG][MainWindow.qml:361][14212]:new version 1.7.7
+2025/12/02 11:51:53.374[DEBUG][MainWindow.qml:354][14212]:check update finish
+2025-12-02 11:52:59,130[INFO][FluLogger.py:102][11840] ===================================================
+2025-12-02 11:52:59,132[INFO][FluLogger.py:103][11840] [AppName] example
+2025-12-02 11:52:59,132[INFO][FluLogger.py:104][11840] [AppPath] example/main.py
+2025-12-02 11:52:59,132[INFO][FluLogger.py:105][11840] [ProcessId] 17652
+2025-12-02 11:52:59,132[INFO][FluLogger.py:106][11840] [DeviceInfo]
+2025-12-02 11:52:59,133[INFO][FluLogger.py:107][11840]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 11:52:59,133[INFO][FluLogger.py:108][11840]   [Manufacturer] 11
+2025-12-02 11:52:59,133[INFO][FluLogger.py:109][11840]   [CPU_ABI] x86_64
+2025-12-02 11:52:59,133[INFO][FluLogger.py:110][11840] [LOG_LEVEL] DEBUG
+2025-12-02 11:52:59,134[INFO][FluLogger.py:111][11840] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 11:52:59,134[INFO][FluLogger.py:112][11840] ===================================================
+2025-12-02 11:52:59,134[DEBUG][main.py:41][11840] Load the resource 'example.imports.resource_rc'
+2025/12/02 11:52:59.169[DEBUG][11840]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 11:53:00.971[DEBUG][MainWindow.qml:351][11840]:start check update...
+2025/12/02 11:53:02.328[DEBUG][MainWindow.qml:360][11840]:current version 1.7.6
+2025/12/02 11:53:02.329[DEBUG][MainWindow.qml:361][11840]:new version 1.7.7
+2025/12/02 11:53:02.331[DEBUG][MainWindow.qml:354][11840]:check update finish
+2025/12/02 11:57:15.271[WARNING][11840]:Retrying to obtain clipboard.
+2025/12/02 11:57:16.267[WARNING][11840]:Retrying to obtain clipboard.
+2025/12/02 11:57:17.288[WARNING][11840]:Retrying to obtain clipboard.
+2025/12/02 11:57:18.290[WARNING][11840]:Retrying to obtain clipboard.
+2025/12/02 11:57:19.291[WARNING][11840]:Retrying to obtain clipboard.
+2025/12/02 11:57:20.292[WARNING][11840]:Retrying to obtain clipboard.
+2025/12/02 11:57:21.300[WARNING][11840]:Retrying to obtain clipboard.
+2025/12/02 11:57:21.356[WARNING][11840]:Retrying to obtain clipboard.
+2025/12/02 11:57:22.267[WARNING][11840]:Retrying to obtain clipboard.
+2025-12-02 11:58:01,701[INFO][FluLogger.py:102][16540] ===================================================
+2025-12-02 11:58:01,702[INFO][FluLogger.py:103][16540] [AppName] example
+2025-12-02 11:58:01,702[INFO][FluLogger.py:104][16540] [AppPath] example/main.py
+2025-12-02 11:58:01,702[INFO][FluLogger.py:105][16540] [ProcessId] 10600
+2025-12-02 11:58:01,702[INFO][FluLogger.py:106][16540] [DeviceInfo]
+2025-12-02 11:58:01,703[INFO][FluLogger.py:107][16540]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 11:58:01,703[INFO][FluLogger.py:108][16540]   [Manufacturer] 11
+2025-12-02 11:58:01,703[INFO][FluLogger.py:109][16540]   [CPU_ABI] x86_64
+2025-12-02 11:58:01,703[INFO][FluLogger.py:110][16540] [LOG_LEVEL] DEBUG
+2025-12-02 11:58:01,703[INFO][FluLogger.py:111][16540] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 11:58:01,703[INFO][FluLogger.py:112][16540] ===================================================
+2025-12-02 11:58:01,704[DEBUG][main.py:41][16540] Load the resource 'example.imports.resource_rc'
+2025/12/02 11:58:01.744[DEBUG][16540]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 11:58:03.596[DEBUG][MainWindow.qml:351][16540]:start check update...
+2025/12/02 11:58:04.727[DEBUG][MainWindow.qml:360][16540]:current version 1.7.6
+2025/12/02 11:58:04.728[DEBUG][MainWindow.qml:361][16540]:new version 1.7.7
+2025/12/02 11:58:04.729[DEBUG][MainWindow.qml:354][16540]:check update finish
+2025-12-02 12:00:23,350[INFO][FluLogger.py:102][12332] ===================================================
+2025-12-02 12:00:23,351[INFO][FluLogger.py:103][12332] [AppName] example
+2025-12-02 12:00:23,351[INFO][FluLogger.py:104][12332] [AppPath] example/main.py
+2025-12-02 12:00:23,351[INFO][FluLogger.py:105][12332] [ProcessId] 12392
+2025-12-02 12:00:23,352[INFO][FluLogger.py:106][12332] [DeviceInfo]
+2025-12-02 12:00:23,352[INFO][FluLogger.py:107][12332]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 12:00:23,352[INFO][FluLogger.py:108][12332]   [Manufacturer] 11
+2025-12-02 12:00:23,353[INFO][FluLogger.py:109][12332]   [CPU_ABI] x86_64
+2025-12-02 12:00:23,353[INFO][FluLogger.py:110][12332] [LOG_LEVEL] DEBUG
+2025-12-02 12:00:23,353[INFO][FluLogger.py:111][12332] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 12:00:23,353[INFO][FluLogger.py:112][12332] ===================================================
+2025-12-02 12:00:23,354[DEBUG][main.py:41][12332] Load the resource 'example.imports.resource_rc'
+2025/12/02 12:00:23.392[DEBUG][12332]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 12:00:25.202[DEBUG][MainWindow.qml:351][12332]:start check update...
+2025/12/02 12:00:27.263[DEBUG][MainWindow.qml:360][12332]:current version 1.7.6
+2025/12/02 12:00:27.263[DEBUG][MainWindow.qml:361][12332]:new version 1.7.7
+2025/12/02 12:00:27.266[DEBUG][MainWindow.qml:354][12332]:check update finish
+2025-12-02 12:10:37,850[INFO][FluLogger.py:102][7596] ===================================================
+2025-12-02 12:10:37,850[INFO][FluLogger.py:103][7596] [AppName] example
+2025-12-02 12:10:37,850[INFO][FluLogger.py:104][7596] [AppPath] example/main.py
+2025-12-02 12:10:37,850[INFO][FluLogger.py:105][7596] [ProcessId] 11376
+2025-12-02 12:10:37,850[INFO][FluLogger.py:106][7596] [DeviceInfo]
+2025-12-02 12:10:37,850[INFO][FluLogger.py:107][7596]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 12:10:37,850[INFO][FluLogger.py:108][7596]   [Manufacturer] 11
+2025-12-02 12:10:37,850[INFO][FluLogger.py:109][7596]   [CPU_ABI] x86_64
+2025-12-02 12:10:37,850[INFO][FluLogger.py:110][7596] [LOG_LEVEL] DEBUG
+2025-12-02 12:10:37,850[INFO][FluLogger.py:111][7596] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 12:10:37,850[INFO][FluLogger.py:112][7596] ===================================================
+2025-12-02 12:10:37,854[DEBUG][main.py:76][7596] Load the resource 'example.imports.resource_rc'
+2025-12-02 12:10:37,854[DEBUG][main.py:77][7596] DPI Mode: 0, DPI Scale: 1.0
+2025/12/02 12:10:37.886[DEBUG][7596]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 12:10:39.633[DEBUG][MainWindow.qml:351][7596]:start check update...
+2025/12/02 12:10:40.996[DEBUG][MainWindow.qml:360][7596]:current version 1.7.6
+2025/12/02 12:10:40.996[DEBUG][MainWindow.qml:361][7596]:new version 1.7.7
+2025/12/02 12:10:41.003[DEBUG][MainWindow.qml:354][7596]:check update finish
+2025-12-02 12:11:02,763[INFO][FluLogger.py:102][11736] ===================================================
+2025-12-02 12:11:02,764[INFO][FluLogger.py:103][11736] [AppName] example
+2025-12-02 12:11:02,764[INFO][FluLogger.py:104][11736] [AppPath] example/main.py
+2025-12-02 12:11:02,764[INFO][FluLogger.py:105][11736] [ProcessId] 18260
+2025-12-02 12:11:02,764[INFO][FluLogger.py:106][11736] [DeviceInfo]
+2025-12-02 12:11:02,764[INFO][FluLogger.py:107][11736]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 12:11:02,764[INFO][FluLogger.py:108][11736]   [Manufacturer] 11
+2025-12-02 12:11:02,764[INFO][FluLogger.py:109][11736]   [CPU_ABI] x86_64
+2025-12-02 12:11:02,764[INFO][FluLogger.py:110][11736] [LOG_LEVEL] DEBUG
+2025-12-02 12:11:02,764[INFO][FluLogger.py:111][11736] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 12:11:02,764[INFO][FluLogger.py:112][11736] ===================================================
+2025-12-02 12:11:02,766[DEBUG][main.py:76][11736] Load the resource 'example.imports.resource_rc'
+2025-12-02 12:11:02,766[DEBUG][main.py:77][11736] DPI Mode: 0, DPI Scale: 1.0
+2025/12/02 12:11:02.800[DEBUG][11736]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 12:11:04.471[DEBUG][MainWindow.qml:351][11736]:start check update...
+2025/12/02 12:11:05.697[DEBUG][MainWindow.qml:360][11736]:current version 1.7.6
+2025/12/02 12:11:05.697[DEBUG][MainWindow.qml:361][11736]:new version 1.7.7
+2025/12/02 12:11:05.700[DEBUG][MainWindow.qml:354][11736]:check update finish
+2025-12-02 12:11:28,297[INFO][FluLogger.py:102][16340] ===================================================
+2025-12-02 12:11:28,297[INFO][FluLogger.py:103][16340] [AppName] example
+2025-12-02 12:11:28,297[INFO][FluLogger.py:104][16340] [AppPath] example/main.py
+2025-12-02 12:11:28,297[INFO][FluLogger.py:105][16340] [ProcessId] 15016
+2025-12-02 12:11:28,297[INFO][FluLogger.py:106][16340] [DeviceInfo]
+2025-12-02 12:11:28,299[INFO][FluLogger.py:107][16340]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 12:11:28,299[INFO][FluLogger.py:108][16340]   [Manufacturer] 11
+2025-12-02 12:11:28,299[INFO][FluLogger.py:109][16340]   [CPU_ABI] x86_64
+2025-12-02 12:11:28,299[INFO][FluLogger.py:110][16340] [LOG_LEVEL] DEBUG
+2025-12-02 12:11:28,299[INFO][FluLogger.py:111][16340] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 12:11:28,299[INFO][FluLogger.py:112][16340] ===================================================
+2025-12-02 12:11:28,299[DEBUG][main.py:76][16340] Load the resource 'example.imports.resource_rc'
+2025-12-02 12:11:28,299[DEBUG][main.py:77][16340] DPI Mode: 0, DPI Scale: 1.0
+2025/12/02 12:11:28.329[DEBUG][16340]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 12:11:29.974[DEBUG][MainWindow.qml:351][16340]:start check update...
+2025/12/02 12:11:31.140[DEBUG][MainWindow.qml:360][16340]:current version 1.7.6
+2025/12/02 12:11:31.140[DEBUG][MainWindow.qml:361][16340]:new version 1.7.7
+2025/12/02 12:11:31.142[DEBUG][MainWindow.qml:354][16340]:check update finish
+2025/12/02 12:12:27.086[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:28.070[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:29.089[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:30.076[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:31.076[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:32.086[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:33.087[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:35.095[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:36.136[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:37.115[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:40.135[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:41.148[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:42.182[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:43.163[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:45.187[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:46.153[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:49.158[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:50.175[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:51.182[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:52.199[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:53.212[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:12:56.050[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:04.175[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:05.176[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:06.200[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:08.197[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:10.215[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:13.229[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:14.244[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:14.305[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:15.256[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:16.273[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:16.328[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:17.288[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:18.280[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:18.341[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:20.293[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:21.319[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:22.312[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:22.368[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:25.314[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:27.334[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:28.342[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:30.363[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:31.377[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:32.389[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:13:33.186[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:14:19.585[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:14:21.592[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:14:23.592[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:14:24.594[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:14:29.635[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:14:31.664[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:14:32.668[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:14:34.674[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:14:35.677[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:14:37.689[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:14:38.711[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:14:39.710[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:14:42.744[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:14:43.746[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:14:44.748[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:14:45.758[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:14:46.762[WARNING][16340]:Retrying to obtain clipboard.
+2025-12-02 12:15:33,462[INFO][FluLogger.py:102][2284] ===================================================
+2025-12-02 12:15:33,463[INFO][FluLogger.py:103][2284] [AppName] example
+2025-12-02 12:15:33,463[INFO][FluLogger.py:104][2284] [AppPath] D:\PyCode\PySide6-FluentUI-QML\example\main.py
+2025-12-02 12:15:33,463[INFO][FluLogger.py:105][2284] [ProcessId] 4076
+2025-12-02 12:15:33,463[INFO][FluLogger.py:106][2284] [DeviceInfo]
+2025-12-02 12:15:33,464[INFO][FluLogger.py:107][2284]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 12:15:33,464[INFO][FluLogger.py:108][2284]   [Manufacturer] 11
+2025-12-02 12:15:33,464[INFO][FluLogger.py:109][2284]   [CPU_ABI] x86_64
+2025-12-02 12:15:33,464[INFO][FluLogger.py:110][2284] [LOG_LEVEL] DEBUG
+2025-12-02 12:15:33,464[INFO][FluLogger.py:111][2284] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 12:15:33,464[INFO][FluLogger.py:112][2284] ===================================================
+2025-12-02 12:15:33,465[DEBUG][main.py:89][2284] Load the resource 'example.imports.resource_rc'
+2025-12-02 12:15:33,465[DEBUG][main.py:90][2284] DPI Mode: 1, DPI Scale: 1.5
+2025/12/02 12:15:33.496[DEBUG][2284]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 12:15:35.409[DEBUG][MainWindow.qml:351][2284]:start check update...
+2025/12/02 12:15:35.576[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:15:36.580[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:15:36.679[DEBUG][MainWindow.qml:360][2284]:current version 1.7.6
+2025/12/02 12:15:36.679[DEBUG][MainWindow.qml:361][2284]:new version 1.7.7
+2025/12/02 12:15:36.679[DEBUG][MainWindow.qml:354][2284]:check update finish
+2025/12/02 12:15:37.581[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:15:38.587[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:15:38.587[WARNING][2284]:Retrying to obtain clipboard.
+2025/12/02 12:15:38.655[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:15:39.587[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:15:39.603[WARNING][2284]:Retrying to obtain clipboard.
+2025/12/02 12:15:47.756[WARNING][2284]:Retrying to obtain clipboard.
+2025/12/02 12:15:47.762[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:15:47.815[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:15:48.758[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:15:49.760[WARNING][2284]:Retrying to obtain clipboard.
+2025/12/02 12:15:49.764[WARNING][16340]:Retrying to obtain clipboard.
+2025-12-02 12:16:00,161[INFO][FluLogger.py:102][2884] ===================================================
+2025-12-02 12:16:00,161[INFO][FluLogger.py:103][2884] [AppName] example
+2025-12-02 12:16:00,162[INFO][FluLogger.py:104][2884] [AppPath] D:\PyCode\PySide6-FluentUI-QML\example\main.py
+2025-12-02 12:16:00,162[INFO][FluLogger.py:105][2884] [ProcessId] 17720
+2025-12-02 12:16:00,162[INFO][FluLogger.py:106][2884] [DeviceInfo]
+2025-12-02 12:16:00,162[INFO][FluLogger.py:107][2884]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 12:16:00,163[INFO][FluLogger.py:108][2884]   [Manufacturer] 11
+2025-12-02 12:16:00,163[INFO][FluLogger.py:109][2884]   [CPU_ABI] x86_64
+2025-12-02 12:16:00,163[INFO][FluLogger.py:110][2884] [LOG_LEVEL] DEBUG
+2025-12-02 12:16:00,163[INFO][FluLogger.py:111][2884] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 12:16:00,163[INFO][FluLogger.py:112][2884] ===================================================
+2025-12-02 12:16:00,164[DEBUG][main.py:89][2884] Load the resource 'example.imports.resource_rc'
+2025-12-02 12:16:00,164[DEBUG][main.py:90][2884] DPI Mode: 1, DPI Scale: 1.75
+2025/12/02 12:16:00.201[DEBUG][2884]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 12:16:00.586[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:16:02.273[DEBUG][MainWindow.qml:351][2884]:start check update...
+2025/12/02 12:16:03.527[DEBUG][MainWindow.qml:360][2884]:current version 1.7.6
+2025/12/02 12:16:03.528[DEBUG][MainWindow.qml:361][2884]:new version 1.7.7
+2025/12/02 12:16:03.529[DEBUG][MainWindow.qml:354][2884]:check update finish
+2025/12/02 12:16:04.623[WARNING][2884]:Retrying to obtain clipboard.
+2025/12/02 12:16:05.635[WARNING][2884]:Retrying to obtain clipboard.
+2025/12/02 12:16:05.635[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:16:05.691[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:16:07.661[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:16:08.671[WARNING][2884]:Retrying to obtain clipboard.
+2025/12/02 12:16:08.726[WARNING][2884]:Retrying to obtain clipboard.
+2025-12-02 12:16:47,948[INFO][FluLogger.py:102][14184] ===================================================
+2025-12-02 12:16:47,948[INFO][FluLogger.py:103][14184] [AppName] example
+2025-12-02 12:16:47,948[INFO][FluLogger.py:104][14184] [AppPath] D:\PyCode\PySide6-FluentUI-QML\example\main.py
+2025-12-02 12:16:47,948[INFO][FluLogger.py:105][14184] [ProcessId] 14416
+2025-12-02 12:16:47,949[INFO][FluLogger.py:106][14184] [DeviceInfo]
+2025-12-02 12:16:47,949[INFO][FluLogger.py:107][14184]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 12:16:47,949[INFO][FluLogger.py:108][14184]   [Manufacturer] 11
+2025-12-02 12:16:47,949[INFO][FluLogger.py:109][14184]   [CPU_ABI] x86_64
+2025-12-02 12:16:47,949[INFO][FluLogger.py:110][14184] [LOG_LEVEL] DEBUG
+2025-12-02 12:16:47,950[INFO][FluLogger.py:111][14184] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 12:16:47,950[INFO][FluLogger.py:112][14184] ===================================================
+2025-12-02 12:16:47,950[DEBUG][main.py:95][14184] Load the resource 'example.imports.resource_rc'
+2025-12-02 12:16:47,950[DEBUG][main.py:96][14184] DPI Mode: 0, DPI Scale: 1.75
+2025/12/02 12:16:47.987[DEBUG][14184]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 12:16:49.711[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:16:49.717[DEBUG][MainWindow.qml:351][14184]:start check update...
+2025/12/02 12:16:50.715[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:16:50.773[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:16:50.921[DEBUG][MainWindow.qml:360][14184]:current version 1.7.6
+2025/12/02 12:16:50.921[DEBUG][MainWindow.qml:361][14184]:new version 1.7.7
+2025/12/02 12:16:50.923[DEBUG][MainWindow.qml:354][14184]:check update finish
+2025/12/02 12:16:51.721[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:16:52.729[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:16:52.729[WARNING][14184]:Retrying to obtain clipboard.
+2025/12/02 12:16:53.712[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:16:58.740[WARNING][14184]:Retrying to obtain clipboard.
+2025/12/02 12:16:59.745[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:17:00.749[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:17:01.762[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:17:01.820[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:17:02.743[WARNING][14184]:Retrying to obtain clipboard.
+2025/12/02 12:17:02.745[WARNING][16340]:Retrying to obtain clipboard.
+2025/12/02 12:17:02.802[WARNING][14184]:Retrying to obtain clipboard.
+2025/12/02 12:17:08.208[WARNING][6008]:QObject::~QObject: Timers cannot be stopped from another thread
+2025-12-02 12:17:59,697[INFO][FluLogger.py:102][10508] ===================================================
+2025-12-02 12:17:59,698[INFO][FluLogger.py:103][10508] [AppName] example
+2025-12-02 12:17:59,698[INFO][FluLogger.py:104][10508] [AppPath] D:\PyCode\PySide6-FluentUI-QML\example\main.py
+2025-12-02 12:17:59,698[INFO][FluLogger.py:105][10508] [ProcessId] 13608
+2025-12-02 12:17:59,698[INFO][FluLogger.py:106][10508] [DeviceInfo]
+2025-12-02 12:17:59,699[INFO][FluLogger.py:107][10508]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 12:17:59,699[INFO][FluLogger.py:108][10508]   [Manufacturer] 11
+2025-12-02 12:17:59,699[INFO][FluLogger.py:109][10508]   [CPU_ABI] x86_64
+2025-12-02 12:17:59,699[INFO][FluLogger.py:110][10508] [LOG_LEVEL] DEBUG
+2025-12-02 12:17:59,699[INFO][FluLogger.py:111][10508] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 12:17:59,699[INFO][FluLogger.py:112][10508] ===================================================
+2025-12-02 12:17:59,700[DEBUG][main.py:95][10508] Load the resource 'example.imports.resource_rc'
+2025-12-02 12:17:59,700[DEBUG][main.py:96][10508] DPI Mode: 0, DPI Scale: 1.75
+2025/12/02 12:17:59.733[DEBUG][10508]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 12:18:01.502[DEBUG][MainWindow.qml:351][10508]:start check update...
+2025/12/02 12:18:03.782[DEBUG][MainWindow.qml:360][10508]:current version 1.7.6
+2025/12/02 12:18:03.783[DEBUG][MainWindow.qml:361][10508]:new version 1.7.7
+2025/12/02 12:18:03.784[DEBUG][MainWindow.qml:354][10508]:check update finish
+2025/12/02 12:18:04.499[WARNING][10508]:Retrying to obtain clipboard.
+2025/12/02 12:18:10.001[WARNING][10508]:Retrying to obtain clipboard.
+2025/12/02 12:18:11.008[WARNING][10508]:Retrying to obtain clipboard.
+2025/12/02 12:18:12.024[WARNING][10508]:Retrying to obtain clipboard.
+2025/12/02 12:18:13.997[WARNING][10508]:Retrying to obtain clipboard.
+2025-12-02 12:21:06,947[INFO][FluLogger.py:102][11000] ===================================================
+2025-12-02 12:21:06,948[INFO][FluLogger.py:103][11000] [AppName] example
+2025-12-02 12:21:06,948[INFO][FluLogger.py:104][11000] [AppPath] D:\PyCode\PySide6-FluentUI-QML\example\main.py
+2025-12-02 12:21:06,948[INFO][FluLogger.py:105][11000] [ProcessId] 13020
+2025-12-02 12:21:06,948[INFO][FluLogger.py:106][11000] [DeviceInfo]
+2025-12-02 12:21:06,948[INFO][FluLogger.py:107][11000]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 12:21:06,948[INFO][FluLogger.py:108][11000]   [Manufacturer] 11
+2025-12-02 12:21:06,949[INFO][FluLogger.py:109][11000]   [CPU_ABI] x86_64
+2025-12-02 12:21:06,949[INFO][FluLogger.py:110][11000] [LOG_LEVEL] DEBUG
+2025-12-02 12:21:06,949[INFO][FluLogger.py:111][11000] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 12:21:06,949[INFO][FluLogger.py:112][11000] ===================================================
+2025-12-02 12:21:06,949[DEBUG][main.py:95][11000] Load the resource 'example.imports.resource_rc'
+2025-12-02 12:21:06,949[DEBUG][main.py:96][11000] DPI Mode: 0, DPI Scale: 1.75
+2025/12/02 12:21:06.983[DEBUG][11000]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 12:21:09.095[DEBUG][MainWindow.qml:351][11000]:start check update...
+2025/12/02 12:21:10.008[WARNING][11000]:Retrying to obtain clipboard.
+2025/12/02 12:21:10.252[DEBUG][MainWindow.qml:360][11000]:current version 1.7.6
+2025/12/02 12:21:10.252[DEBUG][MainWindow.qml:361][11000]:new version 1.7.7
+2025/12/02 12:21:10.254[DEBUG][MainWindow.qml:354][11000]:check update finish
+2025/12/02 12:21:11.010[WARNING][11000]:Retrying to obtain clipboard.
+2025/12/02 12:21:12.015[WARNING][11000]:Retrying to obtain clipboard.
+2025/12/02 12:21:12.077[WARNING][11000]:Retrying to obtain clipboard.
+2025/12/02 12:21:15.044[WARNING][11000]:Retrying to obtain clipboard.
+2025/12/02 12:21:15.098[WARNING][11000]:Retrying to obtain clipboard.
+2025/12/02 12:21:16.064[WARNING][11000]:Retrying to obtain clipboard.
+2025/12/02 12:21:18.004[WARNING][11000]:Retrying to obtain clipboard.
+2025/12/02 12:21:29.004[WARNING][11000]:The cached device pixel ratio value was stale on window expose.  Please file a QTBUG which explains how to reproduce.
+2025-12-02 12:23:03,718[INFO][FluLogger.py:102][6272] ===================================================
+2025-12-02 12:23:03,718[INFO][FluLogger.py:103][6272] [AppName] example
+2025-12-02 12:23:03,718[INFO][FluLogger.py:104][6272] [AppPath] D:\PyCode\PySide6-FluentUI-QML\example\main.py
+2025-12-02 12:23:03,718[INFO][FluLogger.py:105][6272] [ProcessId] 17216
+2025-12-02 12:23:03,718[INFO][FluLogger.py:106][6272] [DeviceInfo]
+2025-12-02 12:23:03,721[INFO][FluLogger.py:107][6272]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 12:23:03,721[INFO][FluLogger.py:108][6272]   [Manufacturer] 11
+2025-12-02 12:23:03,722[INFO][FluLogger.py:109][6272]   [CPU_ABI] x86_64
+2025-12-02 12:23:03,722[INFO][FluLogger.py:110][6272] [LOG_LEVEL] DEBUG
+2025-12-02 12:23:03,722[INFO][FluLogger.py:111][6272] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 12:23:03,722[INFO][FluLogger.py:112][6272] ===================================================
+2025-12-02 12:23:03,723[DEBUG][main.py:95][6272] Load the resource 'example.imports.resource_rc'
+2025-12-02 12:23:03,723[DEBUG][main.py:96][6272] DPI Mode: 1, DPI Scale: 1.5
+2025/12/02 12:23:03.759[DEBUG][6272]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 12:23:05.426[DEBUG][MainWindow.qml:351][6272]:start check update...
+2025/12/02 12:23:06.640[DEBUG][MainWindow.qml:360][6272]:current version 1.7.6
+2025/12/02 12:23:06.641[DEBUG][MainWindow.qml:361][6272]:new version 1.7.7
+2025/12/02 12:23:06.642[DEBUG][MainWindow.qml:354][6272]:check update finish
+2025-12-02 12:23:35,375[INFO][FluLogger.py:102][18252] ===================================================
+2025-12-02 12:23:35,375[INFO][FluLogger.py:103][18252] [AppName] example
+2025-12-02 12:23:35,376[INFO][FluLogger.py:104][18252] [AppPath] D:\PyCode\PySide6-FluentUI-QML\example\main.py
+2025-12-02 12:23:35,376[INFO][FluLogger.py:105][18252] [ProcessId] 5356
+2025-12-02 12:23:35,376[INFO][FluLogger.py:106][18252] [DeviceInfo]
+2025-12-02 12:23:35,377[INFO][FluLogger.py:107][18252]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 12:23:35,377[INFO][FluLogger.py:108][18252]   [Manufacturer] 11
+2025-12-02 12:23:35,377[INFO][FluLogger.py:109][18252]   [CPU_ABI] x86_64
+2025-12-02 12:23:35,377[INFO][FluLogger.py:110][18252] [LOG_LEVEL] DEBUG
+2025-12-02 12:23:35,377[INFO][FluLogger.py:111][18252] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 12:23:35,378[INFO][FluLogger.py:112][18252] ===================================================
+2025-12-02 12:23:35,378[DEBUG][main.py:95][18252] Load the resource 'example.imports.resource_rc'
+2025-12-02 12:23:35,378[DEBUG][main.py:96][18252] DPI Mode: 0, DPI Scale: 1.5
+2025/12/02 12:23:35.411[DEBUG][18252]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 12:23:37.122[DEBUG][MainWindow.qml:351][18252]:start check update...
+2025/12/02 12:23:38.239[DEBUG][MainWindow.qml:360][18252]:current version 1.7.6
+2025/12/02 12:23:38.240[DEBUG][MainWindow.qml:361][18252]:new version 1.7.7
+2025/12/02 12:23:38.242[DEBUG][MainWindow.qml:354][18252]:check update finish
+2025-12-02 12:28:00,521[INFO][FluLogger.py:102][15896] ===================================================
+2025-12-02 12:28:00,537[INFO][FluLogger.py:103][15896] [AppName] example
+2025-12-02 12:28:00,537[INFO][FluLogger.py:104][15896] [AppPath] .\example\main.py
+2025-12-02 12:28:00,537[INFO][FluLogger.py:105][15896] [ProcessId] 6780
+2025-12-02 12:28:00,537[INFO][FluLogger.py:106][15896] [DeviceInfo]
+2025-12-02 12:28:00,538[INFO][FluLogger.py:107][15896]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 12:28:00,538[INFO][FluLogger.py:108][15896]   [Manufacturer] 11
+2025-12-02 12:28:00,538[INFO][FluLogger.py:109][15896]   [CPU_ABI] x86_64
+2025-12-02 12:28:00,538[INFO][FluLogger.py:110][15896] [LOG_LEVEL] DEBUG
+2025-12-02 12:28:00,538[INFO][FluLogger.py:111][15896] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 12:28:00,539[INFO][FluLogger.py:112][15896] ===================================================
+2025-12-02 12:28:00,539[DEBUG][main.py:95][15896] Load the resource 'example.imports.resource_rc'
+2025-12-02 12:28:00,539[DEBUG][main.py:96][15896] DPI Mode: 0, DPI Scale: 1.5
+2025/12/02 12:28:00.576[DEBUG][15896]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 12:28:02.216[DEBUG][MainWindow.qml:351][15896]:start check update...
+2025/12/02 12:28:03.418[DEBUG][MainWindow.qml:360][15896]:current version 1.7.6
+2025/12/02 12:28:03.418[DEBUG][MainWindow.qml:361][15896]:new version 1.7.7
+2025/12/02 12:28:03.420[DEBUG][MainWindow.qml:354][15896]:check update finish
+2025-12-02 12:31:57,464[INFO][FluLogger.py:102][10108] ===================================================
+2025-12-02 12:31:57,465[INFO][FluLogger.py:103][10108] [AppName] example
+2025-12-02 12:31:57,465[INFO][FluLogger.py:104][10108] [AppPath] D:\PyCode\PySide6-FluentUI-QML\example\main.py
+2025-12-02 12:31:57,465[INFO][FluLogger.py:105][10108] [ProcessId] 16548
+2025-12-02 12:31:57,465[INFO][FluLogger.py:106][10108] [DeviceInfo]
+2025-12-02 12:31:57,466[INFO][FluLogger.py:107][10108]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 12:31:57,466[INFO][FluLogger.py:108][10108]   [Manufacturer] 11
+2025-12-02 12:31:57,466[INFO][FluLogger.py:109][10108]   [CPU_ABI] x86_64
+2025-12-02 12:31:57,467[INFO][FluLogger.py:110][10108] [LOG_LEVEL] DEBUG
+2025-12-02 12:31:57,467[INFO][FluLogger.py:111][10108] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 12:31:57,467[INFO][FluLogger.py:112][10108] ===================================================
+2025-12-02 12:31:57,467[DEBUG][main.py:95][10108] Load the resource 'example.imports.resource_rc'
+2025-12-02 12:31:57,467[DEBUG][main.py:96][10108] DPI Mode: 0, DPI Scale: 1.5
+2025/12/02 12:31:57.503[DEBUG][10108]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 12:31:59.204[DEBUG][MainWindow.qml:351][10108]:start check update...
+2025/12/02 12:32:01.296[DEBUG][MainWindow.qml:360][10108]:current version 1.7.6
+2025/12/02 12:32:01.302[DEBUG][MainWindow.qml:361][10108]:new version 1.7.7
+2025/12/02 12:32:01.303[DEBUG][MainWindow.qml:354][10108]:check update finish
+2025/12/02 12:32:03.391[WARNING][10108]:Retrying to obtain clipboard.
+2025/12/02 12:32:04.402[WARNING][10108]:Retrying to obtain clipboard.
+2025/12/02 12:32:05.406[WARNING][10108]:Retrying to obtain clipboard.
+2025/12/02 12:32:05.469[WARNING][10108]:Retrying to obtain clipboard.
+2025/12/02 12:32:06.350[WARNING][10108]:Retrying to obtain clipboard.
+2025/12/02 12:32:15.630[WARNING][10108]:Retrying to obtain clipboard.
+2025/12/02 12:32:17.619[WARNING][10108]:Retrying to obtain clipboard.
+2025-12-02 12:34:49,895[INFO][FluLogger.py:102][15264] ===================================================
+2025-12-02 12:34:49,895[INFO][FluLogger.py:103][15264] [AppName] example
+2025-12-02 12:34:49,895[INFO][FluLogger.py:104][15264] [AppPath] D:\PyCode\PySide6-FluentUI-QML\example\main.py
+2025-12-02 12:34:49,895[INFO][FluLogger.py:105][15264] [ProcessId] 16804
+2025-12-02 12:34:49,896[INFO][FluLogger.py:106][15264] [DeviceInfo]
+2025-12-02 12:34:49,896[INFO][FluLogger.py:107][15264]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 12:34:49,896[INFO][FluLogger.py:108][15264]   [Manufacturer] 11
+2025-12-02 12:34:49,896[INFO][FluLogger.py:109][15264]   [CPU_ABI] x86_64
+2025-12-02 12:34:49,896[INFO][FluLogger.py:110][15264] [LOG_LEVEL] DEBUG
+2025-12-02 12:34:49,896[INFO][FluLogger.py:111][15264] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 12:34:49,896[INFO][FluLogger.py:112][15264] ===================================================
+2025-12-02 12:34:49,896[DEBUG][main.py:95][15264] Load the resource 'example.imports.resource_rc'
+2025-12-02 12:34:49,896[DEBUG][main.py:96][15264] DPI Mode: 1, DPI Scale: 1.25
+2025/12/02 12:34:49.935[DEBUG][15264]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 12:34:51.771[DEBUG][MainWindow.qml:351][15264]:start check update...
+2025/12/02 12:34:53.000[DEBUG][MainWindow.qml:360][15264]:current version 1.7.6
+2025/12/02 12:34:53.001[DEBUG][MainWindow.qml:361][15264]:new version 1.7.7
+2025/12/02 12:34:53.003[DEBUG][MainWindow.qml:354][15264]:check update finish
+2025-12-02 18:03:54,833[INFO][FluLogger.py:102][2076] ===================================================
+2025-12-02 18:03:54,833[INFO][FluLogger.py:103][2076] [AppName] example
+2025-12-02 18:03:54,836[INFO][FluLogger.py:104][2076] [AppPath] example/main.py
+2025-12-02 18:03:54,836[INFO][FluLogger.py:105][2076] [ProcessId] 6744
+2025-12-02 18:03:54,836[INFO][FluLogger.py:106][2076] [DeviceInfo]
+2025-12-02 18:03:54,836[INFO][FluLogger.py:107][2076]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 18:03:54,836[INFO][FluLogger.py:108][2076]   [Manufacturer] 11
+2025-12-02 18:03:54,836[INFO][FluLogger.py:109][2076]   [CPU_ABI] x86_64
+2025-12-02 18:03:54,836[INFO][FluLogger.py:110][2076] [LOG_LEVEL] DEBUG
+2025-12-02 18:03:54,836[INFO][FluLogger.py:111][2076] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 18:03:54,836[INFO][FluLogger.py:112][2076] ===================================================
+2025-12-02 18:03:54,836[DEBUG][main.py:41][2076] Load the resource 'example.imports.resource_rc'
+2025/12/02 18:03:54.881[DEBUG][2076]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 18:03:55.915[WARNING][App.qml:15][2076]:qrc:/example/qml/App.qml:15:5: QML Connections: Detected function "onDpiModeChanged" in Connections element. This is probably intended to be a signal handler but no signal of the target matches the name.
+2025/12/02 18:03:55.915[WARNING][App.qml:15][2076]:qrc:/example/qml/App.qml:15:5: QML Connections: Detected function "onDpiScaleChanged" in Connections element. This is probably intended to be a signal handler but no signal of the target matches the name.
+2025/12/02 18:03:55.964[WARNING][App.qml:37][2076]:qrc:/example/qml/App.qml:37: TypeError: Property 'getDpiMode' of object SettingsHelper(0x1d9a62ec130) is not a function
+2025-12-02 18:05:17,962[INFO][FluLogger.py:102][7348] ===================================================
+2025-12-02 18:05:17,962[INFO][FluLogger.py:103][7348] [AppName] example
+2025-12-02 18:05:17,962[INFO][FluLogger.py:104][7348] [AppPath] example/main.py
+2025-12-02 18:05:17,962[INFO][FluLogger.py:105][7348] [ProcessId] 10580
+2025-12-02 18:05:17,963[INFO][FluLogger.py:106][7348] [DeviceInfo]
+2025-12-02 18:05:17,963[INFO][FluLogger.py:107][7348]   [DeviceId] 82bd9236-9bdb-48bb-9804-655e17aed3e6
+2025-12-02 18:05:17,963[INFO][FluLogger.py:108][7348]   [Manufacturer] 11
+2025-12-02 18:05:17,963[INFO][FluLogger.py:109][7348]   [CPU_ABI] x86_64
+2025-12-02 18:05:17,963[INFO][FluLogger.py:110][7348] [LOG_LEVEL] DEBUG
+2025-12-02 18:05:17,963[INFO][FluLogger.py:111][7348] [LOG_PATH] D:/PyCode/PySide6-FluentUI-QML/log/example_20251202.log
+2025-12-02 18:05:17,963[INFO][FluLogger.py:112][7348] ===================================================
+2025-12-02 18:05:17,963[DEBUG][main.py:41][7348] Load the resource 'example.imports.resource_rc'
+2025/12/02 18:05:18.000[DEBUG][7348]:Load the resource 'FluentUI.imports.resource_rc'
+2025/12/02 18:05:18.772[WARNING][App.qml:15][7348]:qrc:/example/qml/App.qml:15:5: QML Connections: Detected function "onDpiModeChanged" in Connections element. This is probably intended to be a signal handler but no signal of the target matches the name.
+2025/12/02 18:05:18.773[WARNING][App.qml:15][7348]:qrc:/example/qml/App.qml:15:5: QML Connections: Detected function "onDpiScaleChanged" in Connections element. This is probably intended to be a signal handler but no signal of the target matches the name.
+2025/12/02 18:05:18.811[WARNING][App.qml:37][7348]:qrc:/example/qml/App.qml:37: TypeError: Property 'getDpiMode' of object SettingsHelper(0x2290af32100) is not a function
