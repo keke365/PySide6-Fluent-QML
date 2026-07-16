@@ -4,6 +4,7 @@ resource_rc.py
 __pycache__
 .idea
 venv
+.venv
 source.zip
 source_all.zip
 *.qm
